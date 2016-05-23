@@ -1,5 +1,9 @@
 #Welcome to the cs59project wiki!
 
+## DB Design:
+
+
+
 ## API Design:
 * __Login__
   * __POST URL:__ /api/v1/login
@@ -46,7 +50,7 @@
   }
   ```
 
-* __get all tweet__
+* __Get all tweet__
   * __GET URL__: /api/v1/display
   * __Return Data__:
   ```json
