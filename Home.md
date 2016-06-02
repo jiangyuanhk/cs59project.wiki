@@ -11,7 +11,9 @@
   ```json
     {
       "email": "string",
-      "pwd": "string"
+      "password": "string",
+      "userid": "string",
+      "token": "0"
     }
   ```
   * __Return Data:__
@@ -28,8 +30,9 @@
   ```json
   {
     "email": "string",
-    "pwd": "string",
-    "user_id": "string"
+    "password": "string",
+    "userid": "string",
+    "token": "0"
   }
   ```
   * __Return Data:__
@@ -44,9 +47,10 @@
   * __POST Data__:
   ```json  
   {
-    "user_id": "string",
+    "userid": "string",
     "token": "string",
-    "content": "string"
+    "content": "string",
+    "added":"2013-10-17T09:42:49.007Z"
   }
   ```
 
@@ -57,9 +61,9 @@
   {
     "content": [
                   {
-                      "user_id": "string",
+                      "userid": "string",
                       "content": "string",
-                      "time": "string"
+                      "added": "string"
                   }
                ]
   }
