@@ -18,9 +18,11 @@
   ```
   * __Return Data:__
   ```json
-    {
+    { 
+      "email": "string",
+      "password": "string",
+      "user_id": "string",
       "token": "string",
-      "user_id": "string"
     }
   ```
 
@@ -37,9 +39,12 @@
   ```
   * __Return Data:__
   ```json  
-  {
-    "token": "string"
-  }
+    { 
+      "email": "string",
+      "password": "string",
+      "user_id": "string",
+      "token": "string",
+    }
   ```
 
 * __Post a tweet__
